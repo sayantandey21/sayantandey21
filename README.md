@@ -1,46 +1,68 @@
-<h1 align="center">Hi, I'm Sayantan Dey 👋</h1>
+<!-- Animated Waving Header -->
 <p align="center">
-  <b>Aspiring SOC Analyst & B.Tech IT Student @ IEM Kolkata</b><br>
-  Focused on Threat Detection, Log Triage, Network Security & Full-Stack Development
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Sayantan%20Dey&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20SOC%20Analyst%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+</p>
+
+<!-- Animated Typing Headline -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=B.Tech+IT+%40+IEM+Kolkata;Threat+Detection+%26+SOC+Log+Triage;DNS+Tunneling+%26+Network+Security;Building+Full-Stack+Apps+with+React+%26+Python" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sayantan-dey-iem2007">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:sayantand626@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=sayantandey21&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" />
 </p>
 
 ---
 
-### 🛡️ About Me
-- Undergraduate in **Information Technology** at the **Institute of Engineering and Management (IEM), Kolkata**
-- Passionate about **SOC operations, DNS tunneling detection, and incident triage**
-- Presented an AI/ML research abstract at **SENSE-SG 2026** (Singapore)
-- Active participant in cybersecurity workshops & hackathons (SAR Security Workshop 2026)
+### Terminal // `whoami`
+```yaml
+name: Sayantan Dey
+role: Aspiring SOC Analyst & Software Developer
+education: B.Tech in Information Technology @ IEM Kolkata
+location: Kolkata, India
+research: Presented AI/ML abstract at SENSE-SG 2026 (Singapore)
+focus: [Log Triage, DNS Tunneling Detection, Incident Response, Full-Stack Dev]
+currently_building:
+  - SentinelScope (SOC Log Triage & DNS Entropy Analyzer)
+  - Interactive React + Vite Developer Portfolio
+```
 
-### 🚀 Featured Projects
-| Project | Stack | What it does |
-|---|---|---|
-| **SentinelScope** | React, Vite, JS | Client-side SOC log triage dashboard & DNS tunneling entropy analyzer |
-| **SmartRoute Kolkata** | Python, Flask, React | Real-time route planner using Dijkstra & A* pathfinding algorithms |
-| **NEXUS ALPR** | MATLAB, OCR | Automated License Plate Recognition system with GUI & CSV export |
-| **Digital Logic Gate Identifier** | Python, Streamlit, scikit-learn | Classifies natural-language descriptions into digital logic gates |
+---
 
-### 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+### Featured Work
+| Project | Stack | Highlight |
+| :--- | :--- | :--- |
+| **SentinelScope** | React · Vite · JS | Client-side SOC log triage dashboard & DNS tunneling entropy analyzer |
+| **SmartRoute Kolkata** | Python · Flask · React | Real-time route planner using Dijkstra & A* pathfinding algorithms |
+| **NEXUS ALPR** | MATLAB · OCR | Automated License Plate Recognition system with GUI & CSV export |
+| **Digital Logic Gate Identifier** | Python · Streamlit · scikit-learn | Classifies natural-language descriptions into digital logic gates |
 
-### 📊 GitHub Stats
+---
+
+### Tech Stack
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sayantandey21&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.io/api/top-langs/?username=sayantandey21&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://skillicons.dev/icons?i=python,js,react,vite,cpp,java,matlab,flask,html,css,git,vscode&theme=dark" />
+</p>
+
+---
+
+### Live GitHub Telemetry
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sayantandey21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="160" />
+  <img src="https://streak-stats.demolab.com?user=sayantandey21&theme=tokyonight&hide_border=true&background=0D1117" height="160" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayantandey21&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="100%" />
+</p>
+
+<!-- Animated Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f172a&height=90&section=footer" width="100%" />
 </p>
