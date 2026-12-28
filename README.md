@@ -20,23 +20,9 @@
 
 <!-- ═══ QUICK LINKS & LIVE VIEW COUNTER ═══ -->
 
-<p align="center">
-
-<a href="https://www.linkedin.com/in/sayantan-dey-iem2007"><img src="https://img.shields.io/badge/LINKEDIN-00F0FF?style=for-the-badge&logo=linkedin&logoColor=0d0221" alt="LinkedIn" /></a>
-
-<a href="mailto:sayantand626@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF007F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<a href="https://github.com/sayantandey21"><img src="https://img.shields.io/badge/GITHUB-7B2CBF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=sayantandey21&color=ff007f&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-
-</p>
-
-
-
-<br />
-
-
+<div align="center">
+  <a href="https://www.linkedin.com/in/sayantan-dey-iem2007"><img src="https://img.shields.io/badge/LINKEDIN-00F0FF?style=for-the-badge&logo=linkedin&logoColor=0d0221" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:sayantand626@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF007F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://github.com/sayantandey21"><img src="https://img.shields.io/badge/GITHUB-7B2CBF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=sayantandey21&color=ff007f&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
 
 <!-- ═══ 01 // ABOUT ME ═══ -->
 
