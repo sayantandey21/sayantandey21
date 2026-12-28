@@ -57,6 +57,7 @@ node: Kolkata, India
 | Project | Domain | Stack | Description |
 | :--- | :--- | :--- | :--- |
 | **[KavyaNLP](https://github.com/sayantandey21/kavya-nlp)** • [Live Demo](https://kavya-nlp-dey-s.streamlit.app) | AI / ML & NLP | `Python` `Streamlit` `mDeBERTa-v3` `Plotly` | Hybrid Bengali lyric mood & rhyme analyzer combining zero-shot Transformer classification, emotional arc tracking, and phonetic Unicode folding. |
+| **[গল্পকার (Golpokar)](https://github.com/sayantandey21/golpokar)** • [Live Demo](https://sayantandey21.github.io/golpokar/) | Creative Web App | `HTML` `CSS` `ES6 JS` `Gemini API` | Zero-dependency Bengali short story studio featuring an offline literary engine, alternative endings, audio reading, inline editor, 3 themes, and optional Gemini AI mode. |
 | **SentinelScope** | Cybersecurity / SOC | `React` `Vite` `JavaScript` | Client-side SOC log triage and DNS tunneling entropy analyzer built for live security analysis workflows. |
 | **SmartRoute Kolkata** | Algorithms / Full-Stack | `Python` `Flask` `React` | Traffic route planner implementing Dijkstra and A* pathfinding algorithms with an interactive web frontend. |
 | **NEXUS ALPR** | Computer Vision | `MATLAB` `OCR` `GUI` | Automated License Plate Recognition system with a five-stage image processing pipeline, interactive dashboard, and CSV export. |
@@ -68,12 +69,17 @@ node: Kolkata, India
 ### `04 // LIVE_TELEMETRY`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sayantandey21&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=00F0FF&icon_color=FF007F&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=sayantandey21&theme=synthwave&hide_border=true&background=0D0221&ring=00F0FF&fire=FF007F&currStreakLabel=00F0FF" alt="GitHub Streak" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sayantandey21&theme=2077" alt="GitHub Stats" />
+  <img height="175" src="https://streak-stats.demolab.com?user=sayantandey21&theme=synthwave&hide_border=true&background=0D0221&ring=00F0FF&fire=FF007F&currStreakLabel=00F0FF" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayantandey21&layout=compact&theme=synthwave&hide_border=true&bg_color=0D0221&title_color=00F0FF&text_color=E2E8F0" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sayantandey21&theme=2077" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sayantandey21&theme=2077" alt="Most Commit Language" />
+</p>
+
+<p align="center">
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sayantandey21&theme=2077" alt="Profile Details" />
 </p>
 
 <!-- ANIMATED CYBERPUNK WAVING FOOTER -->
