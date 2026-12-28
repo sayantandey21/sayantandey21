@@ -23,24 +23,22 @@
 
 <table>
   <tr>
-    <td width="52%" valign="top">
+    <td width="50%" valign="middle">
 
 ```yaml
 operator: Sayantan Dey
 degree: B.Tech IT (2nd Year) @ IEM Kolkata
-location: Kolkata, India 🇮🇳
+location: Kolkata, India
 status: Open to Research & Internships
 highlight: SENSE-SG 2026 Presenter (SG)
+research: Hybrid AI/ML & Multilingual NLP
+focus: SOC Analysis • Web Security
+languages: [Python, C++, Java, JS]
 ```
 
   </td>
-  <td width="48%" valign="top">
-
-- 🛡️ **Security & SOC** — Log triage, DNS tunneling entropy & threat analysis
-- 🧠 **AI / ML & NLP** — Transformers, zero-shot classification & Bengali NLP
-- ⚡ **Full-Stack Systems** — React, Flask, Streamlit & algorithmic web tools
-- 🎯 **Currently** — Shipping open-source AI + security projects
-
+  <td width="50%" align="center" valign="middle">
+    <img src="./coding-coffee.svg" width="100%" alt="Live animated digital boy drinking coffee and coding" />
   </td>
   </tr>
 </table>
