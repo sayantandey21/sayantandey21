@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 150" width="820" height="150" role="img" aria-label="Cyberpunk GitHub achievements and trophy shelf">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0221"/>
+      <stop offset="100%" stop-color="#170833"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#00B8D4"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF80BF"/>
+      <stop offset="100%" stop-color="#FF007F"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D8B4FE"/>
+      <stop offset="100%" stop-color="#7B2CBF"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <style>
+      .t-float1 { animation: tf 3.6s ease-in-out infinite; }
+      .t-float2 { animation: tf 3.6s ease-in-out 0.6s infinite; }
+      .t-float3 { animation: tf 3.6s ease-in-out 1.2s infinite; }
+      .t-float4 { animation: tf 3.6s ease-in-out 1.8s infinite; }
+      .t-float5 { animation: tf 3.6s ease-in-out 2.4s infinite; }
+      @keyframes tf { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="816" height="146" rx="14" fill="url(#tBg)" stroke="#3B1D6E" stroke-width="1.8"/>
+  <text x="24" y="25" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="#00F0FF" letter-spacing="1.2">TROPHY_SHELF // VERIFIED_MILESTONES</text>
+  <line x1="24" y1="33" x2="796" y2="33" stroke="#2B1554" stroke-width="1"/>
+
+  <!-- Card 1: SENSE-SG 2026 -->
+  <g transform="translate(22,44)">
+    <rect width="146" height="88" rx="10" fill="#180A36" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="73" y="34" text-anchor="middle" font-size="22" class="t-float1">🏆</text>
+    <text x="73" y="56" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="url(#gold)">SENSE-SG 2026</text>
+    <text x="73" y="72" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#CBD5E1">Presenter • Singapore</text>
+  </g>
+
+  <!-- Card 2: SOC & Security -->
+  <g transform="translate(179,44)">
+    <rect width="146" height="88" rx="10" fill="#180A36" stroke="#00F0FF" stroke-width="1.2"/>
+    <text x="73" y="34" text-anchor="middle" font-size="22" class="t-float2">🛡️</text>
+    <text x="73" y="56" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="url(#cyan)">CYBER / SOC</text>
+    <text x="73" y="72" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#CBD5E1">SentinelScope Lab</text>
+  </g>
+
+  <!-- Card 3: AI / ML NLP -->
+  <g transform="translate(336,44)">
+    <rect width="146" height="88" rx="10" fill="#180A36" stroke="#FF007F" stroke-width="1.2"/>
+    <text x="73" y="34" text-anchor="middle" font-size="22" class="t-float3">🧠</text>
+    <text x="73" y="56" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="url(#pink)">AI / ML &amp; NLP</text>
+    <text x="73" y="72" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#CBD5E1">KavyaNLP • mDeBERTa</text>
+  </g>
+
+  <!-- Card 4: Live Web Shipper -->
+  <g transform="translate(493,44)">
+    <rect width="146" height="88" rx="10" fill="#180A36" stroke="#9D4EDD" stroke-width="1.2"/>
+    <text x="73" y="34" text-anchor="middle" font-size="22" class="t-float4">🚀</text>
+    <text x="73" y="56" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="url(#violet)">OPEN SHIPPER</text>
+    <text x="73" y="72" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#CBD5E1">Golpokar • Live App</text>
+  </g>
+
+  <!-- Card 5: Polyglot Builder -->
+  <g transform="translate(650,44)">
+    <rect width="148" height="88" rx="10" fill="#180A36" stroke="#10B981" stroke-width="1.2"/>
+    <text x="74" y="34" text-anchor="middle" font-size="22" class="t-float5">⚡</text>
+    <text x="74" y="56" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="700" fill="url(#mint)">MULTI-STACK</text>
+    <text x="74" y="72" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9" fill="#CBD5E1">Py • C++ • Java • JS</text>
+  </g>
+</svg>

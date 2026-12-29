@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 156" width="820" height="156" role="img" aria-label="Live cyberpunk status and rotating quotes terminal">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0221"/>
+      <stop offset="50%" stop-color="#15082E"/>
+      <stop offset="100%" stop-color="#0F0524"/>
+    </linearGradient>
+    <linearGradient id="stBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#FF007F"/>
+    </linearGradient>
+    <style>
+      .pulse { animation: pulse 1.6s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+      .cur { animation: cur 0.9s steps(1) infinite; }
+      @keyframes cur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .q1 { animation: qCycle 16s infinite; opacity: 0; }
+      .q2 { animation: qCycle 16s 4s infinite; opacity: 0; }
+      .q3 { animation: qCycle 16s 8s infinite; opacity: 0; }
+      .q4 { animation: qCycle 16s 12s infinite; opacity: 0; }
+      @keyframes qCycle {
+        0% { opacity: 0; transform: translateY(6px); }
+        5%, 22% { opacity: 1; transform: translateY(0px); }
+        26%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      .scan { animation: scanMove 4.5s linear infinite; }
+      @keyframes scanMove {
+        0% { transform: translateX(-180px); }
+        100% { transform: translateX(980px); }
+      }
+    </style>
+    <clipPath id="stClip"><rect x="2" y="2" width="816" height="152" rx="14"/></clipPath>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FF007F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="816" height="152" rx="14" fill="url(#stBg)" stroke="url(#stBorder)" stroke-width="2"/>
+
+  <g clip-path="url(#stClip)">
+    <!-- Subtle Scanline Sweep -->
+    <rect x="0" y="34" width="180" height="122" fill="url(#scanGrad)" class="scan"/>
+
+    <!-- Top Bar -->
+    <rect x="0" y="0" width="820" height="34" fill="#080116" fill-opacity="0.9"/>
+    <line x1="0" y1="34" x2="820" y2="34" stroke="#2D1658" stroke-width="1"/>
+    <circle cx="22" cy="17" r="4.8" fill="#FF007F"/>
+    <circle cx="38" cy="17" r="4.8" fill="#FFD166"/>
+    <circle cx="54" cy="17" r="4.8" fill="#00F0FF"/>
+    <text x="74" y="21" font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" fill="#A5B4FC">live-status // operator-feed.sh</text>
+
+    <!-- Status Pill -->
+    <rect x="572" y="8" width="230" height="18" rx="9" fill="#00FF9C" fill-opacity="0.12" stroke="#00FF9C" stroke-width="1"/>
+    <circle cx="585" cy="17" r="3.4" fill="#00FF9C" class="pulse"/>
+    <text x="595" y="21" font-family="JetBrains Mono, Consolas, monospace" font-size="10" font-weight="700" fill="#6EE7B7">ONLINE • OPEN TO INTERNSHIPS</text>
+
+    <!-- Status Readout Row -->
+    <text x="26" y="64" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#00F0FF" font-weight="700">[MISSION]</text>
+    <text x="108" y="64" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#E2E8F0">Building AI/ML, Multilingual NLP &amp; Cybersecurity Tools</text>
+    <rect x="524" y="54" width="7" height="12" fill="#FF007F" class="cur"/>
+
+    <!-- Divider -->
+    <line x1="26" y1="80" x2="794" y2="80" stroke="#2B1554" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Rotating Quotes -->
+    <g font-family="JetBrains Mono, Consolas, monospace" font-size="13.5">
+      <g class="q1">
+        <text x="26" y="109" fill="#FF66B2">&gt; “Security is not a product, but a continuous mindset.”</text>
+        <text x="26" y="131" font-size="11" fill="#7DD3FC">// module: cyber-defense • node: kolkata-in</text>
+      </g>
+      <g class="q2">
+        <text x="26" y="109" fill="#00F0FF">&gt; “First, solve the problem. Then, write the code.”</text>
+        <text x="26" y="131" font-size="11" fill="#C4B5FD">// module: algorithmic-thinking • stack: py / cpp / js</text>
+      </g>
+      <g class="q3">
+        <text x="26" y="109" fill="#FFD166">&gt; “Teaching machines to read Bengali poetry &amp; catch threats.”</text>
+        <text x="26" y="131" font-size="11" fill="#FF99C8">// module: hybrid-ai-nlp • project: KavyaNLP &amp; Golpokar</text>
+      </g>
+      <g class="q4">
+        <text x="26" y="109" fill="#A78BFA">&gt; “Every log tells a story — read the entropy before the breach.”</text>
+        <text x="26" y="131" font-size="11" fill="#6EE7B7">// module: soc-triage • project: SentinelScope</text>
+      </g>
+    </g>
+
+    <!-- Right Mini Telemetry Pill -->
+    <rect x="650" y="96" width="144" height="40" rx="8" fill="#1C0D3B" stroke="#7B2CBF" stroke-width="1"/>
+    <text x="664" y="113" font-family="JetBrains Mono, Consolas, monospace" font-size="9.5" fill="#94A3B8">UPTIME TARGET</text>
+    <text x="664" y="128" font-family="JetBrains Mono, Consolas, monospace" font-size="12" font-weight="700" fill="#00F0FF">99.9% • SENSE-SG '26</text>
+  </g>
+</svg>
